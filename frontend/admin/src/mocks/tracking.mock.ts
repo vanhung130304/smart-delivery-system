@@ -1,0 +1,101 @@
+
+import type { TrackingData } from "@/types/tracking";
+
+export const mockTrackingData: TrackingData = {
+  shippers: [
+    {
+      id: 1,
+      employeeCode: "SP001",
+      name: "Trần Văn Nam",
+      phone: "0900000001",
+      vehiclePlate: "29A-123.45",
+      status: "DELIVERING",
+      latitude: 21.0285,
+      longitude: 105.8145,
+      activeOrders: 3,
+      currentOrderCode: "SDMS-00002",
+    },
+    {
+      id: 2,
+      employeeCode: "SP002",
+      name: "Lê Văn Minh",
+      phone: "0900000002",
+      vehiclePlate: "29B-234.56",
+      status: "AVAILABLE",
+      latitude: 21.0365,
+      longitude: 105.7905,
+      activeOrders: 0,
+      currentOrderCode: null,
+    },
+    {
+      id: 3,
+      employeeCode: "SP003",
+      name: "Nguyễn Văn Hùng",
+      phone: "0900000003",
+      vehiclePlate: "30A-345.67",
+      status: "DELIVERING",
+      latitude: 21.0155,
+      longitude: 105.8305,
+      activeOrders: 2,
+      currentOrderCode: "SDMS-00004",
+    },
+    {
+      id: 4,
+      employeeCode: "SP004",
+      name: "Phạm Văn Đức",
+      phone: "0900000004",
+      vehiclePlate: "30B-456.78",
+      status: "AVAILABLE",
+      latitude: 21.0485,
+      longitude: 105.8205,
+      activeOrders: 0,
+      currentOrderCode: null,
+    },
+    {
+      id: 5,
+      employeeCode: "SP005",
+      name: "Hoàng Văn Long",
+      phone: "0900000005",
+      vehiclePlate: "29C-567.89",
+      status: "OFFLINE",
+      latitude: 21.0085,
+      longitude: 105.7955,
+      activeOrders: 0,
+      currentOrderCode: null,
+    },
+  ],
+
+  points: [
+    {
+      id: 1,
+      orderCode: "SDMS-00002",
+      type: "PICKUP",
+      address: "Điểm lấy hàng - Cầu Giấy",
+      latitude: 21.0345,
+      longitude: 105.8005,
+    },
+    {
+      id: 2,
+      orderCode: "SDMS-00002",
+      type: "DELIVERY",
+      address: "Điểm giao hàng - Đống Đa",
+      latitude: 21.0205,
+      longitude: 105.8355,
+    },
+  ],
+
+  routes: [
+    {
+      id: 1,
+      shipperId: 1,
+      orderCode: "SDMS-00002",
+      coordinates: [
+        [21.0345, 105.8005],
+        [21.0315, 105.8055],
+        [21.0285, 105.8145],
+        [21.0255, 105.8225],
+        [21.0205, 105.8355],
+      ],
+    },
+  ],
+};
